@@ -1,6 +1,8 @@
 #!/usr/bin/env node
 // Validates pricing.json: schema shape, value types, referential integrity,
-// and GT Edge SOP provenance rules (no Chinese-origin or Chinese-distilled models).
+// Provenance (country of origin, chineseOrigin / distilledFromChineseModel) is recorded as
+// metadata only so admins can filter or govern by country/region via policy. No provider or
+// model is excluded by origin (GT Edge SOP 2026-12-23: show all global providers and models).
 //
 // Usage: node scripts/validate-pricing.mjs [path/to/pricing.json]
 
@@ -27,7 +29,8 @@ const BLOCKED_PATTERNS = [
   /\bsensetime\b/i, /\biflytek\b/i, /chines/i, /\bchina\b/i,
 ];
 
-const ALLOWED_ORIGINS = new Set(["US", "EU"]);
+// provenance.origin is an ISO 3166-1 alpha-2 code (US, EU, CN, FR, CA, ...) or "unknown".
+const ORIGIN_RE = /^([A-Z]{2}|unknown)$/;
 const ALLOWED_STATUS = new Set(["active", "preview", "deprecated", "retired", "enterprise"]);
 const ALLOWED_MODALITIES = new Set([
   "text", "chat", "vision", "reasoning", "code", "embedding", "reranker",
@@ -65,6 +68,7 @@ if (!Array.isArray(doc.providers) || doc.providers.length === 0) err(`providers 
 if (!Array.isArray(doc.models) || doc.models.length === 0) err(`models must be a non-empty array`);
 
 function provenanceCheck(label, ...texts) {
+  return; // origin is metadata only; never a validation failure
   const hay = texts.filter(Boolean).join(" | ");
   for (const re of BLOCKED_PATTERNS) {
     if (re.test(hay)) err(`${label}: blocked Chinese-origin/distilled match ${re} in "${hay}"`);
@@ -108,11 +112,15 @@ for (const [i, m] of (doc.models ?? []).entries()) {
   const pv = m.provenance;
   if (!pv || typeof pv !== "object") err(`${label}: missing provenance object`);
   else {
-    if (!ALLOWED_ORIGINS.has(pv.origin)) err(`${label}: provenance.origin must be US or EU, got ${JSON.stringify(pv.origin)}`);
-    if (pv.chineseOrigin !== false) err(`${label}: provenance.chineseOrigin must be false`);
-    if (pv.distilledFromChineseModel !== false) err(`${label}: provenance.distilledFromChineseModel must be false`);
-    if (pv.origin === "US" && m.countryOfOrigin !== "US") err(`${label}: countryOfOrigin ${m.countryOfOrigin} disagrees with provenance.origin US`);
+    if (typeof pv.origin !== "string" || !ORIGIN_RE.test(pv.origin)) err(label + ": provenance.origin must be an ISO country code or unknown, got " + JSON.stringify(pv.origin));
+    for (const k of ["chineseOrigin", "distilledFromChineseModel"]) {
+      if (typeof pv[k] !== "boolean") err(label + ": provenance." + k + " must be a boolean");
+    }
   }
+
+  if (m.source !== undefined && typeof m.source !== "string") err(label + ": source must be a string");
+  if (m.updatedAt !== undefined && m.updatedAt !== null && Number.isNaN(Date.parse(m.updatedAt))) err(label + ": updatedAt must be ISO-8601 or null");
+
   provenanceCheck(label, m.provider, m.modelId, m.displayName, m.modelDeveloper, m.countryOfOrigin, pv?.origin, pv?.notes);
 
   // ---- pricing ----
@@ -135,6 +143,25 @@ for (const [i, m] of (doc.models ?? []).entries()) {
   }
 }
 
+// GPU cloud offers (optional array)
+if (doc.gpuClouds !== undefined) {
+  if (!Array.isArray(doc.gpuClouds)) err("gpuClouds must be an array");
+  else {
+    const gids = new Set();
+    const gp = new Set((doc.gpuCloudProviders || []).map((p) => p.id));
+    for (const [i, g] of doc.gpuClouds.entries()) {
+      const label = "gpuClouds[" + i + "]" + (g && g.id ? " (" + g.id + ")" : "");
+      if (!g || typeof g !== "object") { err(label + ": must be an object"); continue; }
+      for (const k of ["id", "provider", "gpu"]) if (typeof g[k] !== "string" || !g[k]) err(label + ": missing " + k);
+      if (gids.has(g.id)) err(label + ": duplicate id");
+      gids.add(g.id);
+      if (gp.size && !gp.has(g.provider)) err(label + ": unknown GPU provider " + g.provider);
+      if (!(typeof g.pricePerGpuHourUsd === "number" && g.pricePerGpuHourUsd > 0)) err(label + ": pricePerGpuHourUsd must be a positive number");
+      if (!(Number.isInteger(g.gpuCount) && g.gpuCount > 0)) err(label + ": gpuCount must be a positive integer");
+    }
+  }
+}
+
 // replacement references must resolve
 for (const m of doc.models ?? []) {
   if (m?.replacementModelId && !ids.has(m.replacementModelId)) {
@@ -154,4 +181,7 @@ console.log(`OK: ${file}`);
 console.log(`schemaVersion=${doc.schemaVersion} catalogVersion=${doc.catalogVersion ?? "-"} updatedAt=${doc.updatedAt}`);
 console.log(`providers=${doc.providers.length} models=${doc.models.length}`);
 console.log(Object.entries(byProvider).map(([k, v]) => `  ${k}: ${v}`).join("\n"));
-console.log(`provenance: no Chinese-origin or Chinese-distilled models found`);
+if (Array.isArray(doc.gpuClouds)) console.log("gpuCloudProviders=" + new Set(doc.gpuClouds.map((g) => g.provider)).size + " gpuCloudOffers=" + doc.gpuClouds.length);
+const origins = {};
+for (const m of doc.models) { const o = m.provenance?.origin ?? "?"; origins[o] = (origins[o] ?? 0) + 1; }
+console.log("model origin metadata: " + Object.entries(origins).sort().map(([k, v]) => k + "=" + v).join(" "));
