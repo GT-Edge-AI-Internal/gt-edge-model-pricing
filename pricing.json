@@ -1,0 +1,2140 @@
+{
+  "schemaVersion": "1.0.0",
+  "catalogVersion": "2026.12.23",
+  "updatedAt": "2026-12-23T00:00:00Z",
+  "currency": "USD",
+  "priceUnit": "per 1M tokens unless a pricing field says otherwise",
+  "policy": {
+    "excludeChineseOriginModels": true,
+    "excludeChineseDistilledModels": true,
+    "preferredOrigins": [
+      "US",
+      "EU"
+    ]
+  },
+  "providers": [
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "countryOfOrigin": "US",
+      "pricingUrl": "https://platform.openai.com/docs/pricing",
+      "defaultEndpoint": "https://api.openai.com/v1"
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "countryOfOrigin": "US",
+      "pricingUrl": "https://docs.anthropic.com/en/docs/about-claude/pricing",
+      "defaultEndpoint": "https://api.anthropic.com/v1"
+    },
+    {
+      "id": "google-gemini",
+      "name": "Google Gemini",
+      "countryOfOrigin": "US",
+      "pricingUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+      "defaultEndpoint": "https://generativelanguage.googleapis.com/v1beta"
+    },
+    {
+      "id": "aws-bedrock",
+      "name": "AWS Bedrock",
+      "countryOfOrigin": "US",
+      "pricingUrl": "https://aws.amazon.com/bedrock/pricing/",
+      "defaultEndpoint": "https://bedrock-runtime.us-east-1.amazonaws.com"
+    },
+    {
+      "id": "groq",
+      "name": "Groq",
+      "countryOfOrigin": "US",
+      "pricingUrl": "https://console.groq.com/docs/models",
+      "defaultEndpoint": "https://api.groq.com/openai/v1"
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral AI",
+      "countryOfOrigin": "FR",
+      "pricingUrl": "https://mistral.ai/pricing/api",
+      "defaultEndpoint": "https://api.mistral.ai/v1"
+    },
+    {
+      "id": "azure-openai",
+      "name": "Azure OpenAI",
+      "countryOfOrigin": "US",
+      "pricingUrl": "https://azure.microsoft.com/en-us/pricing/details/cognitive-services/openai-service/",
+      "defaultEndpoint": "https://{resource}.openai.azure.com"
+    },
+    {
+      "id": "nvidia-nim",
+      "name": "NVIDIA NIM",
+      "countryOfOrigin": "US",
+      "pricingUrl": "https://build.nvidia.com/",
+      "defaultEndpoint": "https://integrate.api.nvidia.com/v1"
+    },
+    {
+      "id": "xai",
+      "name": "xAI",
+      "countryOfOrigin": "US",
+      "pricingUrl": "https://docs.x.ai/docs/pricing",
+      "defaultEndpoint": "https://api.x.ai/v1"
+    },
+    {
+      "id": "local-vllm",
+      "name": "Local / vLLM",
+      "countryOfOrigin": "US",
+      "pricingUrl": null,
+      "defaultEndpoint": "http://{host}:8000/v1"
+    }
+  ],
+  "models": [
+    {
+      "id": "openai/gpt-6.3-astra",
+      "provider": "openai",
+      "modelId": "gpt-6.3-astra",
+      "displayName": "GPT-6.3 Astra",
+      "status": "active",
+      "modalities": [
+        "text",
+        "vision",
+        "chat"
+      ],
+      "contextWindow": null,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "OpenAI",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 8,
+        "outputPer1MTokens": 40,
+        "cachedInputPer1MTokens": 0.4,
+        "batchInputPer1MTokens": 4,
+        "batchOutputPer1MTokens": 20
+      },
+      "source": "https://platform.openai.com/docs/pricing",
+      "notes": "Current flagship. Short-context (<=272K input) rates; long-context rates are 2x input / 1.5x output."
+    },
+    {
+      "id": "openai/gpt-6.2-sol",
+      "provider": "openai",
+      "modelId": "gpt-6.2-sol",
+      "displayName": "GPT-6.2 Sol",
+      "status": "active",
+      "modalities": [
+        "text",
+        "vision",
+        "chat"
+      ],
+      "contextWindow": null,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "OpenAI",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 2,
+        "outputPer1MTokens": 10,
+        "cachedInputPer1MTokens": 0.1,
+        "batchInputPer1MTokens": 1,
+        "batchOutputPer1MTokens": 5
+      },
+      "source": "https://platform.openai.com/docs/pricing",
+      "notes": "Short-context (<=272K input) rates."
+    },
+    {
+      "id": "openai/gpt-6.1-terra",
+      "provider": "openai",
+      "modelId": "gpt-6.1-terra",
+      "displayName": "GPT-6.1 Terra",
+      "status": "active",
+      "modalities": [
+        "text",
+        "vision",
+        "chat"
+      ],
+      "contextWindow": null,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "OpenAI",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 1,
+        "outputPer1MTokens": 5,
+        "cachedInputPer1MTokens": 0.05,
+        "batchInputPer1MTokens": 0.5,
+        "batchOutputPer1MTokens": 2.5
+      },
+      "source": "https://platform.openai.com/docs/pricing",
+      "notes": "Short-context (<=272K input) rates."
+    },
+    {
+      "id": "openai/gpt-6-luna",
+      "provider": "openai",
+      "modelId": "gpt-6-luna",
+      "displayName": "GPT-6 Luna",
+      "status": "active",
+      "modalities": [
+        "text",
+        "vision",
+        "chat"
+      ],
+      "contextWindow": null,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "OpenAI",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0.1,
+        "outputPer1MTokens": 0.5,
+        "cachedInputPer1MTokens": 0.01,
+        "batchInputPer1MTokens": 0.05,
+        "batchOutputPer1MTokens": 0.25
+      },
+      "source": "https://platform.openai.com/docs/pricing",
+      "notes": "OpenAI's recommended replacement for gpt-4o, gpt-4o-mini, gpt-4.1 and gpt-4.1-mini."
+    },
+    {
+      "id": "openai/gpt-4.1",
+      "provider": "openai",
+      "modelId": "gpt-4.1",
+      "displayName": "GPT-4.1",
+      "status": "deprecated",
+      "modalities": [
+        "text",
+        "vision",
+        "chat"
+      ],
+      "contextWindow": 1047576,
+      "maxOutputTokens": 32768,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "OpenAI",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 2,
+        "outputPer1MTokens": 8,
+        "cachedInputPer1MTokens": 0.5,
+        "batchInputPer1MTokens": 1,
+        "batchOutputPer1MTokens": 4
+      },
+      "replacementModelId": "openai/gpt-6-luna",
+      "source": "https://platform.openai.com/docs/pricing",
+      "notes": "Deprecated; scheduled shutdown Jan 14, 2027."
+    },
+    {
+      "id": "openai/gpt-4.1-mini",
+      "provider": "openai",
+      "modelId": "gpt-4.1-mini",
+      "displayName": "GPT-4.1 mini",
+      "status": "deprecated",
+      "modalities": [
+        "text",
+        "vision",
+        "chat"
+      ],
+      "contextWindow": 1047576,
+      "maxOutputTokens": 32768,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "OpenAI",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0.4,
+        "outputPer1MTokens": 1.6,
+        "cachedInputPer1MTokens": 0.1,
+        "batchInputPer1MTokens": 0.2,
+        "batchOutputPer1MTokens": 0.8
+      },
+      "replacementModelId": "openai/gpt-6-luna",
+      "source": "https://platform.openai.com/docs/pricing",
+      "notes": "Deprecated; scheduled shutdown Jan 14, 2027."
+    },
+    {
+      "id": "openai/gpt-4o",
+      "provider": "openai",
+      "modelId": "gpt-4o",
+      "displayName": "GPT-4o",
+      "status": "deprecated",
+      "modalities": [
+        "text",
+        "vision",
+        "chat"
+      ],
+      "contextWindow": 128000,
+      "maxOutputTokens": 16384,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "OpenAI",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 2.5,
+        "outputPer1MTokens": 10,
+        "cachedInputPer1MTokens": 1.25,
+        "batchInputPer1MTokens": 1.25,
+        "batchOutputPer1MTokens": 5
+      },
+      "replacementModelId": "openai/gpt-6-luna",
+      "source": "https://platform.openai.com/docs/pricing",
+      "notes": "Deprecated; scheduled shutdown Jan 14, 2027."
+    },
+    {
+      "id": "openai/gpt-4o-mini",
+      "provider": "openai",
+      "modelId": "gpt-4o-mini",
+      "displayName": "GPT-4o mini",
+      "status": "deprecated",
+      "modalities": [
+        "text",
+        "vision",
+        "chat"
+      ],
+      "contextWindow": 128000,
+      "maxOutputTokens": 16384,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "OpenAI",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0.15,
+        "outputPer1MTokens": 0.6,
+        "cachedInputPer1MTokens": 0.075,
+        "batchInputPer1MTokens": 0.075,
+        "batchOutputPer1MTokens": 0.3
+      },
+      "replacementModelId": "openai/gpt-6-luna",
+      "source": "https://platform.openai.com/docs/pricing",
+      "notes": "Deprecated; scheduled shutdown Jan 14, 2027."
+    },
+    {
+      "id": "openai/o3",
+      "provider": "openai",
+      "modelId": "o3",
+      "displayName": "o3",
+      "status": "retired",
+      "modalities": [
+        "text",
+        "vision",
+        "reasoning"
+      ],
+      "contextWindow": 200000,
+      "maxOutputTokens": 100000,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "OpenAI",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 2,
+        "outputPer1MTokens": 8,
+        "cachedInputPer1MTokens": 0.5,
+        "batchInputPer1MTokens": 1,
+        "batchOutputPer1MTokens": 4
+      },
+      "source": "https://web.archive.org/web/20260116030822/https://platform.openai.com/docs/pricing",
+      "notes": "Shut down Dec 11, 2026 per https://developers.openai.com/api/docs/deprecations. Last published list price (Jan 2026 archive). Batch = 50% of standard."
+    },
+    {
+      "id": "openai/o4-mini",
+      "provider": "openai",
+      "modelId": "o4-mini",
+      "displayName": "o4-mini",
+      "status": "retired",
+      "modalities": [
+        "text",
+        "vision",
+        "reasoning"
+      ],
+      "contextWindow": 200000,
+      "maxOutputTokens": 100000,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "OpenAI",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 1.1,
+        "outputPer1MTokens": 4.4,
+        "cachedInputPer1MTokens": 0.275,
+        "batchInputPer1MTokens": 0.55,
+        "batchOutputPer1MTokens": 2.2
+      },
+      "source": "https://web.archive.org/web/20260116030822/https://platform.openai.com/docs/pricing",
+      "notes": "Shut down Oct 23, 2026 per https://developers.openai.com/api/docs/deprecations. Last published list price (Jan 2026 archive). Batch = 50% of standard."
+    },
+    {
+      "id": "openai/text-embedding-3-large",
+      "provider": "openai",
+      "modelId": "text-embedding-3-large",
+      "displayName": "Text Embedding 3 Large",
+      "status": "active",
+      "modalities": [
+        "embedding"
+      ],
+      "contextWindow": 8192,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "OpenAI",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0.13,
+        "outputPer1MTokens": null,
+        "cachedInputPer1MTokens": null,
+        "batchInputPer1MTokens": null,
+        "batchOutputPer1MTokens": null
+      },
+      "source": "https://platform.openai.com/docs/pricing"
+    },
+    {
+      "id": "openai/text-embedding-3-small",
+      "provider": "openai",
+      "modelId": "text-embedding-3-small",
+      "displayName": "Text Embedding 3 Small",
+      "status": "active",
+      "modalities": [
+        "embedding"
+      ],
+      "contextWindow": 8192,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "OpenAI",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0.02,
+        "outputPer1MTokens": null,
+        "cachedInputPer1MTokens": null,
+        "batchInputPer1MTokens": null,
+        "batchOutputPer1MTokens": null
+      },
+      "source": "https://platform.openai.com/docs/pricing"
+    },
+    {
+      "id": "openai/whisper-1",
+      "provider": "openai",
+      "modelId": "whisper-1",
+      "displayName": "Whisper",
+      "status": "deprecated",
+      "modalities": [
+        "audio",
+        "stt"
+      ],
+      "contextWindow": null,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "OpenAI",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": null,
+        "outputPer1MTokens": null,
+        "cachedInputPer1MTokens": null,
+        "batchInputPer1MTokens": null,
+        "batchOutputPer1MTokens": null,
+        "perAudioMinute": 0.006
+      },
+      "source": "https://platform.openai.com/docs/pricing",
+      "notes": "Billed per audio minute. Deprecated; scheduled shutdown Feb 26, 2027 (replacement: gpt-transcribe / gpt-live-transcribe)."
+    },
+    {
+      "id": "openai/gpt-transcribe",
+      "provider": "openai",
+      "modelId": "gpt-transcribe",
+      "displayName": "GPT Transcribe",
+      "status": "active",
+      "modalities": [
+        "audio",
+        "stt"
+      ],
+      "contextWindow": null,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "OpenAI",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": null,
+        "outputPer1MTokens": null,
+        "cachedInputPer1MTokens": null,
+        "batchInputPer1MTokens": null,
+        "batchOutputPer1MTokens": null,
+        "perAudioMinute": 0.0045
+      },
+      "source": "https://platform.openai.com/docs/pricing",
+      "notes": "Billed per audio minute."
+    },
+    {
+      "id": "openai/tts-1",
+      "provider": "openai",
+      "modelId": "tts-1",
+      "displayName": "TTS-1",
+      "status": "deprecated",
+      "modalities": [
+        "audio",
+        "tts"
+      ],
+      "contextWindow": null,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "OpenAI",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": null,
+        "outputPer1MTokens": null,
+        "cachedInputPer1MTokens": null,
+        "batchInputPer1MTokens": null,
+        "batchOutputPer1MTokens": null,
+        "per1MCharacters": 15
+      },
+      "source": "https://platform.openai.com/docs/pricing",
+      "notes": "Billed per 1M input characters. Deprecated; scheduled shutdown Jan 6, 2027."
+    },
+    {
+      "id": "openai/gpt-image-2",
+      "provider": "openai",
+      "modelId": "gpt-image-2",
+      "displayName": "GPT Image 2",
+      "status": "active",
+      "modalities": [
+        "image",
+        "image-generation"
+      ],
+      "contextWindow": null,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "OpenAI",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 5,
+        "outputPer1MTokens": null,
+        "cachedInputPer1MTokens": 1.25,
+        "batchInputPer1MTokens": 2.5,
+        "batchOutputPer1MTokens": null,
+        "imageInputPer1MTokens": 8,
+        "imageOutputPer1MTokens": 30,
+        "batchImageOutputPer1MTokens": 15
+      },
+      "source": "https://platform.openai.com/docs/pricing",
+      "notes": "Text input $5 / cached $1.25; image input $8; image output $30 per 1M tokens."
+    },
+    {
+      "id": "openai/gpt-image-1",
+      "provider": "openai",
+      "modelId": "gpt-image-1",
+      "displayName": "GPT Image 1",
+      "status": "retired",
+      "modalities": [
+        "image",
+        "image-generation"
+      ],
+      "contextWindow": null,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "OpenAI",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 5,
+        "outputPer1MTokens": null,
+        "cachedInputPer1MTokens": 1.25,
+        "batchInputPer1MTokens": null,
+        "batchOutputPer1MTokens": null,
+        "imageInputPer1MTokens": 10,
+        "imageOutputPer1MTokens": 40
+      },
+      "replacementModelId": "openai/gpt-image-2",
+      "source": "https://web.archive.org/web/20260116030822/https://platform.openai.com/docs/pricing",
+      "notes": "Shut down Oct 23, 2026 per https://developers.openai.com/api/docs/deprecations. Last published list price (Jan 2026 archive)."
+    },
+    {
+      "id": "anthropic/claude-sonnet-5-6",
+      "provider": "anthropic",
+      "modelId": "claude-sonnet-5-6",
+      "displayName": "Claude Sonnet 5.6",
+      "status": "active",
+      "modalities": [
+        "text",
+        "vision",
+        "chat"
+      ],
+      "contextWindow": null,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "Anthropic",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 2,
+        "outputPer1MTokens": 10,
+        "cachedInputPer1MTokens": 0.1,
+        "batchInputPer1MTokens": 1,
+        "batchOutputPer1MTokens": 5
+      },
+      "source": "https://docs.anthropic.com/en/docs/about-claude/pricing",
+      "notes": "cachedInput = cache hits/refreshes; 5m cache writes $2.50, 1h cache writes $4."
+    },
+    {
+      "id": "anthropic/claude-opus-5-6",
+      "provider": "anthropic",
+      "modelId": "claude-opus-5-6",
+      "displayName": "Claude Opus 5.6",
+      "status": "active",
+      "modalities": [
+        "text",
+        "vision",
+        "chat"
+      ],
+      "contextWindow": null,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "Anthropic",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 4,
+        "outputPer1MTokens": 20,
+        "cachedInputPer1MTokens": 0.2,
+        "batchInputPer1MTokens": 2,
+        "batchOutputPer1MTokens": 10
+      },
+      "source": "https://docs.anthropic.com/en/docs/about-claude/pricing",
+      "notes": "cachedInput = cache hits/refreshes; 5m cache writes $5, 1h cache writes $8."
+    },
+    {
+      "id": "anthropic/claude-haiku-5-5",
+      "provider": "anthropic",
+      "modelId": "claude-haiku-5-5",
+      "displayName": "Claude Haiku 5.5",
+      "status": "active",
+      "modalities": [
+        "text",
+        "vision",
+        "chat"
+      ],
+      "contextWindow": null,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "Anthropic",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0.1,
+        "outputPer1MTokens": 0.5,
+        "cachedInputPer1MTokens": 0.01,
+        "batchInputPer1MTokens": 0.05,
+        "batchOutputPer1MTokens": 0.25
+      },
+      "source": "https://docs.anthropic.com/en/docs/about-claude/pricing",
+      "notes": "Rates for prompts up to 100K tokens; above 100K: input $0.50, output $2.50."
+    },
+    {
+      "id": "anthropic/claude-sonnet-4-6",
+      "provider": "anthropic",
+      "modelId": "claude-sonnet-4-6",
+      "displayName": "Claude Sonnet 4.6",
+      "status": "active",
+      "modalities": [
+        "text",
+        "vision",
+        "chat"
+      ],
+      "contextWindow": 200000,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "Anthropic",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 3,
+        "outputPer1MTokens": 15,
+        "cachedInputPer1MTokens": 0.3,
+        "batchInputPer1MTokens": 1.5,
+        "batchOutputPer1MTokens": 7.5
+      },
+      "source": "https://docs.anthropic.com/en/docs/about-claude/pricing"
+    },
+    {
+      "id": "anthropic/claude-haiku-4-5",
+      "provider": "anthropic",
+      "modelId": "claude-haiku-4-5",
+      "displayName": "Claude Haiku 4.5",
+      "status": "active",
+      "modalities": [
+        "text",
+        "vision",
+        "chat"
+      ],
+      "contextWindow": 200000,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "Anthropic",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 1,
+        "outputPer1MTokens": 5,
+        "cachedInputPer1MTokens": 0.1,
+        "batchInputPer1MTokens": 0.5,
+        "batchOutputPer1MTokens": 2.5
+      },
+      "source": "https://docs.anthropic.com/en/docs/about-claude/pricing"
+    },
+    {
+      "id": "anthropic/claude-sonnet-4-20250514",
+      "provider": "anthropic",
+      "modelId": "claude-sonnet-4-20250514",
+      "displayName": "Claude Sonnet 4",
+      "status": "retired",
+      "modalities": [
+        "text",
+        "vision",
+        "chat"
+      ],
+      "contextWindow": 200000,
+      "maxOutputTokens": 64000,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "Anthropic",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 3,
+        "outputPer1MTokens": 15,
+        "cachedInputPer1MTokens": 0.3,
+        "batchInputPer1MTokens": 1.5,
+        "batchOutputPer1MTokens": 7.5
+      },
+      "replacementModelId": "anthropic/claude-sonnet-4-6",
+      "source": "https://docs.anthropic.com/en/docs/about-claude/pricing",
+      "notes": "Retired June 15, 2026 per https://platform.claude.com/docs/en/about-claude/model-deprecations. Still listed under Additional models on the pricing page."
+    },
+    {
+      "id": "anthropic/claude-opus-4-20250514",
+      "provider": "anthropic",
+      "modelId": "claude-opus-4-20250514",
+      "displayName": "Claude Opus 4",
+      "status": "retired",
+      "modalities": [
+        "text",
+        "vision",
+        "chat"
+      ],
+      "contextWindow": 200000,
+      "maxOutputTokens": 32000,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "Anthropic",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 15,
+        "outputPer1MTokens": 75,
+        "cachedInputPer1MTokens": 1.5,
+        "batchInputPer1MTokens": 7.5,
+        "batchOutputPer1MTokens": 37.5
+      },
+      "replacementModelId": "anthropic/claude-opus-5-6",
+      "source": "https://docs.anthropic.com/en/docs/about-claude/pricing",
+      "notes": "Retired June 15, 2026 per https://platform.claude.com/docs/en/about-claude/model-deprecations. Still listed under Additional models on the pricing page."
+    },
+    {
+      "id": "anthropic/claude-3-7-sonnet-20250219",
+      "provider": "anthropic",
+      "modelId": "claude-3-7-sonnet-20250219",
+      "displayName": "Claude 3.7 Sonnet",
+      "status": "retired",
+      "modalities": [
+        "text",
+        "vision",
+        "chat"
+      ],
+      "contextWindow": 200000,
+      "maxOutputTokens": 64000,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "Anthropic",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 3,
+        "outputPer1MTokens": 15,
+        "cachedInputPer1MTokens": 0.3,
+        "batchInputPer1MTokens": 1.5,
+        "batchOutputPer1MTokens": 7.5
+      },
+      "replacementModelId": "anthropic/claude-sonnet-4-6",
+      "source": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "notes": "Retired Feb 19, 2026. Last published list price."
+    },
+    {
+      "id": "anthropic/claude-3-5-haiku-20241022",
+      "provider": "anthropic",
+      "modelId": "claude-3-5-haiku-20241022",
+      "displayName": "Claude 3.5 Haiku",
+      "status": "retired",
+      "modalities": [
+        "text",
+        "chat"
+      ],
+      "contextWindow": 200000,
+      "maxOutputTokens": 8192,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "Anthropic",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0.8,
+        "outputPer1MTokens": 4,
+        "cachedInputPer1MTokens": 0.08,
+        "batchInputPer1MTokens": 0.4,
+        "batchOutputPer1MTokens": 2
+      },
+      "replacementModelId": "anthropic/claude-haiku-4-5",
+      "source": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "notes": "Retired Feb 19, 2026. Last published list price."
+    },
+    {
+      "id": "google-gemini/gemini-3.1-pro-preview",
+      "provider": "google-gemini",
+      "modelId": "gemini-3.1-pro-preview",
+      "displayName": "Gemini 3.1 Pro Preview",
+      "status": "preview",
+      "modalities": [
+        "text",
+        "vision",
+        "audio",
+        "chat"
+      ],
+      "contextWindow": 1048576,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "Google",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 2,
+        "outputPer1MTokens": 12,
+        "cachedInputPer1MTokens": 0.2,
+        "batchInputPer1MTokens": 1,
+        "batchOutputPer1MTokens": 6
+      },
+      "source": "https://ai.google.dev/gemini-api/docs/pricing",
+      "notes": "Prompts <=200K tokens; above 200K: input $4, output $18. Batch = 50%."
+    },
+    {
+      "id": "google-gemini/gemini-3.8-flash",
+      "provider": "google-gemini",
+      "modelId": "gemini-3.8-flash",
+      "displayName": "Gemini 3.8 Flash",
+      "status": "active",
+      "modalities": [
+        "text",
+        "vision",
+        "audio",
+        "chat"
+      ],
+      "contextWindow": 1048576,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "Google",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0.75,
+        "outputPer1MTokens": 3.75,
+        "cachedInputPer1MTokens": 0.075,
+        "batchInputPer1MTokens": 0.375,
+        "batchOutputPer1MTokens": 1.875
+      },
+      "source": "https://ai.google.dev/gemini-api/docs/pricing",
+      "notes": "Promotional pricing through Dec 31, 2026; from Jan 1, 2027: input $1.50, output $7.50, cached $0.15. Replacement for gemini-2.5-pro."
+    },
+    {
+      "id": "google-gemini/gemini-3.5-flash-lite",
+      "provider": "google-gemini",
+      "modelId": "gemini-3.5-flash-lite",
+      "displayName": "Gemini 3.5 Flash-Lite",
+      "status": "active",
+      "modalities": [
+        "text",
+        "vision",
+        "audio",
+        "chat"
+      ],
+      "contextWindow": 1048576,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "Google",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0.3,
+        "outputPer1MTokens": 2.5,
+        "cachedInputPer1MTokens": 0.03,
+        "batchInputPer1MTokens": 0.15,
+        "batchOutputPer1MTokens": 1.25
+      },
+      "source": "https://ai.google.dev/gemini-api/docs/pricing",
+      "notes": "Replacement for gemini-2.5-flash. Batch = 50%."
+    },
+    {
+      "id": "google-gemini/gemini-2.5-pro",
+      "provider": "google-gemini",
+      "modelId": "gemini-2.5-pro",
+      "displayName": "Gemini 2.5 Pro",
+      "status": "deprecated",
+      "modalities": [
+        "text",
+        "vision",
+        "audio",
+        "chat"
+      ],
+      "contextWindow": 1048576,
+      "maxOutputTokens": 65536,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "Google",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 1.25,
+        "outputPer1MTokens": 10,
+        "cachedInputPer1MTokens": 0.31,
+        "batchInputPer1MTokens": 0.625,
+        "batchOutputPer1MTokens": 5
+      },
+      "replacementModelId": "google-gemini/gemini-3.8-flash",
+      "source": "https://web.archive.org/web/20251001000000/https://ai.google.dev/gemini-api/docs/pricing",
+      "notes": "Deprecated; requests auto-route to gemini-3.8-flash at 3.8 Flash rates (https://ai.google.dev/gemini-api/docs/deprecations). Last published list price, prompts <=200K."
+    },
+    {
+      "id": "google-gemini/gemini-2.5-flash",
+      "provider": "google-gemini",
+      "modelId": "gemini-2.5-flash",
+      "displayName": "Gemini 2.5 Flash",
+      "status": "deprecated",
+      "modalities": [
+        "text",
+        "vision",
+        "audio",
+        "chat"
+      ],
+      "contextWindow": 1048576,
+      "maxOutputTokens": 65536,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "Google",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0.3,
+        "outputPer1MTokens": 2.5,
+        "cachedInputPer1MTokens": 0.075,
+        "batchInputPer1MTokens": 0.15,
+        "batchOutputPer1MTokens": 1.25
+      },
+      "replacementModelId": "google-gemini/gemini-3.5-flash-lite",
+      "source": "https://web.archive.org/web/20251001000000/https://ai.google.dev/gemini-api/docs/pricing",
+      "notes": "Deprecated; requests auto-route to gemini-3.5-flash-lite at its rates (https://ai.google.dev/gemini-api/docs/deprecations). Last published list price."
+    },
+    {
+      "id": "google-gemini/gemini-2.0-flash",
+      "provider": "google-gemini",
+      "modelId": "gemini-2.0-flash",
+      "displayName": "Gemini 2.0 Flash",
+      "status": "retired",
+      "modalities": [
+        "text",
+        "vision",
+        "audio",
+        "chat"
+      ],
+      "contextWindow": 1048576,
+      "maxOutputTokens": 8192,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "Google",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0.1,
+        "outputPer1MTokens": 0.4,
+        "cachedInputPer1MTokens": 0.025,
+        "batchInputPer1MTokens": 0.05,
+        "batchOutputPer1MTokens": 0.2
+      },
+      "replacementModelId": "google-gemini/gemini-3.8-flash",
+      "source": "https://web.archive.org/web/20251001000000/https://ai.google.dev/gemini-api/docs/pricing",
+      "notes": "Shut down June 1, 2026 per https://ai.google.dev/gemini-api/docs/deprecations. Last published list price."
+    },
+    {
+      "id": "google-gemini/gemini-embedding-001",
+      "provider": "google-gemini",
+      "modelId": "gemini-embedding-001",
+      "displayName": "Gemini Embedding",
+      "status": "active",
+      "modalities": [
+        "embedding"
+      ],
+      "contextWindow": 2048,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "Google",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0.15,
+        "outputPer1MTokens": null,
+        "cachedInputPer1MTokens": null,
+        "batchInputPer1MTokens": null,
+        "batchOutputPer1MTokens": null
+      },
+      "source": "https://ai.google.dev/gemini-api/docs/pricing"
+    },
+    {
+      "id": "google-gemini/gemini-embedding-2",
+      "provider": "google-gemini",
+      "modelId": "gemini-embedding-2",
+      "displayName": "Gemini Embedding 2",
+      "status": "active",
+      "modalities": [
+        "embedding"
+      ],
+      "contextWindow": null,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "Google",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0.2,
+        "outputPer1MTokens": null,
+        "cachedInputPer1MTokens": null,
+        "batchInputPer1MTokens": null,
+        "batchOutputPer1MTokens": null
+      },
+      "source": "https://ai.google.dev/gemini-api/docs/pricing",
+      "notes": "Multimodal embedding; text input rate."
+    },
+    {
+      "id": "google-gemini/text-embedding-004",
+      "provider": "google-gemini",
+      "modelId": "text-embedding-004",
+      "displayName": "Text Embedding 004",
+      "status": "retired",
+      "modalities": [
+        "embedding"
+      ],
+      "contextWindow": 2048,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "Google",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0.15,
+        "outputPer1MTokens": null,
+        "cachedInputPer1MTokens": null,
+        "batchInputPer1MTokens": null,
+        "batchOutputPer1MTokens": null
+      },
+      "replacementModelId": "google-gemini/gemini-embedding-2",
+      "source": "https://ai.google.dev/gemini-api/docs/deprecations",
+      "notes": "Shut down Jan 14, 2026; replacement gemini-embedding-2. Last published list price."
+    },
+    {
+      "id": "aws-bedrock/anthropic.claude-sonnet-4-6",
+      "provider": "aws-bedrock",
+      "modelId": "anthropic.claude-sonnet-4-6",
+      "displayName": "Claude Sonnet 4.6 (Bedrock)",
+      "status": "active",
+      "modalities": [
+        "text",
+        "vision",
+        "chat"
+      ],
+      "contextWindow": 200000,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "Anthropic",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 3,
+        "outputPer1MTokens": 15,
+        "cachedInputPer1MTokens": 0.3,
+        "batchInputPer1MTokens": 1.5,
+        "batchOutputPer1MTokens": 7.5
+      },
+      "source": "https://aws.amazon.com/bedrock/pricing/ (AWS Price List API, us-east-1)",
+      "notes": "Global cross-region rates; regional/geo endpoints carry a 10% premium (input $3.30, output $16.50)."
+    },
+    {
+      "id": "aws-bedrock/anthropic.claude-sonnet-4-5",
+      "provider": "aws-bedrock",
+      "modelId": "anthropic.claude-sonnet-4-5",
+      "displayName": "Claude Sonnet 4.5 (Bedrock)",
+      "status": "active",
+      "modalities": [
+        "text",
+        "vision",
+        "chat"
+      ],
+      "contextWindow": 200000,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "Anthropic",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 3,
+        "outputPer1MTokens": 15,
+        "cachedInputPer1MTokens": 0.3,
+        "batchInputPer1MTokens": 1.5,
+        "batchOutputPer1MTokens": 7.5
+      },
+      "source": "https://aws.amazon.com/bedrock/pricing/ (AWS Price List API, us-east-1)",
+      "notes": "Global cross-region rates; geo endpoints input $3.30, output $16.50. Claude Sonnet 4 and Claude 3.7 Sonnet are no longer listed on Bedrock."
+    },
+    {
+      "id": "aws-bedrock/meta.llama3-3-70b-instruct-v1:0",
+      "provider": "aws-bedrock",
+      "modelId": "meta.llama3-3-70b-instruct-v1:0",
+      "displayName": "Llama 3.3 70B Instruct (Bedrock)",
+      "status": "active",
+      "modalities": [
+        "text",
+        "chat"
+      ],
+      "contextWindow": 128000,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "Meta",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0.72,
+        "outputPer1MTokens": 0.72,
+        "cachedInputPer1MTokens": null,
+        "batchInputPer1MTokens": 0.36,
+        "batchOutputPer1MTokens": 0.36
+      },
+      "source": "https://aws.amazon.com/bedrock/pricing/ (AWS Price List API, us-east-1)"
+    },
+    {
+      "id": "aws-bedrock/amazon.nova-pro-v1:0",
+      "provider": "aws-bedrock",
+      "modelId": "amazon.nova-pro-v1:0",
+      "displayName": "Amazon Nova Pro",
+      "status": "active",
+      "modalities": [
+        "text",
+        "vision",
+        "chat"
+      ],
+      "contextWindow": 300000,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "Amazon",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0.8,
+        "outputPer1MTokens": 3.2,
+        "cachedInputPer1MTokens": 0.2,
+        "batchInputPer1MTokens": 0.4,
+        "batchOutputPer1MTokens": 1.6
+      },
+      "source": "https://aws.amazon.com/bedrock/pricing/ (AWS Price List API, us-east-1)"
+    },
+    {
+      "id": "aws-bedrock/amazon.nova-lite-v1:0",
+      "provider": "aws-bedrock",
+      "modelId": "amazon.nova-lite-v1:0",
+      "displayName": "Amazon Nova Lite",
+      "status": "active",
+      "modalities": [
+        "text",
+        "vision",
+        "chat"
+      ],
+      "contextWindow": 300000,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "Amazon",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0.06,
+        "outputPer1MTokens": 0.24,
+        "cachedInputPer1MTokens": 0.015,
+        "batchInputPer1MTokens": 0.03,
+        "batchOutputPer1MTokens": 0.12
+      },
+      "source": "https://aws.amazon.com/bedrock/pricing/ (AWS Price List API, us-east-1)"
+    },
+    {
+      "id": "aws-bedrock/amazon.titan-embed-text-v2:0",
+      "provider": "aws-bedrock",
+      "modelId": "amazon.titan-embed-text-v2:0",
+      "displayName": "Amazon Titan Text Embeddings V2",
+      "status": "active",
+      "modalities": [
+        "embedding"
+      ],
+      "contextWindow": 8192,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "Amazon",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0.02,
+        "outputPer1MTokens": null,
+        "cachedInputPer1MTokens": null,
+        "batchInputPer1MTokens": 0.01,
+        "batchOutputPer1MTokens": null
+      },
+      "source": "https://aws.amazon.com/bedrock/pricing/ (AWS Price List API, us-east-1)"
+    },
+    {
+      "id": "groq/openai/gpt-oss-120b",
+      "provider": "groq",
+      "modelId": "openai/gpt-oss-120b",
+      "displayName": "GPT OSS 120B (Groq)",
+      "status": "active",
+      "modalities": [
+        "text",
+        "chat",
+        "reasoning"
+      ],
+      "contextWindow": 131072,
+      "maxOutputTokens": 65536,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "OpenAI",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0.33,
+        "outputPer1MTokens": 0.71,
+        "cachedInputPer1MTokens": null,
+        "batchInputPer1MTokens": null,
+        "batchOutputPer1MTokens": null
+      },
+      "source": "https://console.groq.com/docs/models"
+    },
+    {
+      "id": "groq/openai/gpt-oss-20b",
+      "provider": "groq",
+      "modelId": "openai/gpt-oss-20b",
+      "displayName": "GPT OSS 20B (Groq)",
+      "status": "active",
+      "modalities": [
+        "text",
+        "chat",
+        "reasoning"
+      ],
+      "contextWindow": 131072,
+      "maxOutputTokens": 65536,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "OpenAI",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0.17,
+        "outputPer1MTokens": 0.36,
+        "cachedInputPer1MTokens": null,
+        "batchInputPer1MTokens": null,
+        "batchOutputPer1MTokens": null
+      },
+      "source": "https://console.groq.com/docs/models"
+    },
+    {
+      "id": "groq/llama-3.3-70b-versatile",
+      "provider": "groq",
+      "modelId": "llama-3.3-70b-versatile",
+      "displayName": "Llama 3.3 70B Versatile (Groq)",
+      "status": "enterprise",
+      "modalities": [
+        "text",
+        "chat"
+      ],
+      "contextWindow": 131072,
+      "maxOutputTokens": 32768,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "Meta",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0.59,
+        "outputPer1MTokens": 0.79,
+        "cachedInputPer1MTokens": null,
+        "batchInputPer1MTokens": null,
+        "batchOutputPer1MTokens": null
+      },
+      "source": "https://web.archive.org/web/20260114054049/https://groq.com/pricing",
+      "notes": "Now listed as Enterprise / Contact Sales on Groq's models page; price is the last published public list price (Jan 2026)."
+    },
+    {
+      "id": "groq/llama-3.1-8b-instant",
+      "provider": "groq",
+      "modelId": "llama-3.1-8b-instant",
+      "displayName": "Llama 3.1 8B Instant (Groq)",
+      "status": "enterprise",
+      "modalities": [
+        "text",
+        "chat"
+      ],
+      "contextWindow": 131072,
+      "maxOutputTokens": 131072,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "Meta",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0.05,
+        "outputPer1MTokens": 0.08,
+        "cachedInputPer1MTokens": null,
+        "batchInputPer1MTokens": null,
+        "batchOutputPer1MTokens": null
+      },
+      "source": "https://web.archive.org/web/20260114054049/https://groq.com/pricing",
+      "notes": "Now listed as Enterprise / Contact Sales on Groq's models page; price is the last published public list price (Jan 2026)."
+    },
+    {
+      "id": "groq/whisper-large-v3",
+      "provider": "groq",
+      "modelId": "whisper-large-v3",
+      "displayName": "Whisper Large v3 (Groq)",
+      "status": "active",
+      "modalities": [
+        "audio",
+        "stt"
+      ],
+      "contextWindow": null,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "OpenAI",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": null,
+        "outputPer1MTokens": null,
+        "cachedInputPer1MTokens": null,
+        "batchInputPer1MTokens": null,
+        "batchOutputPer1MTokens": null,
+        "perAudioHour": 0.111
+      },
+      "source": "https://console.groq.com/docs/models",
+      "notes": "Billed per hour of audio."
+    },
+    {
+      "id": "groq/whisper-large-v3-turbo",
+      "provider": "groq",
+      "modelId": "whisper-large-v3-turbo",
+      "displayName": "Whisper Large v3 Turbo (Groq)",
+      "status": "active",
+      "modalities": [
+        "audio",
+        "stt"
+      ],
+      "contextWindow": null,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "OpenAI",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": null,
+        "outputPer1MTokens": null,
+        "cachedInputPer1MTokens": null,
+        "batchInputPer1MTokens": null,
+        "batchOutputPer1MTokens": null,
+        "perAudioHour": 0.04
+      },
+      "source": "https://console.groq.com/docs/models",
+      "notes": "Billed per hour of audio."
+    },
+    {
+      "id": "mistral/mistral-large-latest",
+      "provider": "mistral",
+      "modelId": "mistral-large-latest",
+      "displayName": "Mistral Large 4",
+      "status": "active",
+      "modalities": [
+        "text",
+        "vision",
+        "chat"
+      ],
+      "contextWindow": null,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "FR",
+      "modelDeveloper": "Mistral AI",
+      "provenance": {
+        "origin": "EU",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0.7,
+        "outputPer1MTokens": 2.1,
+        "cachedInputPer1MTokens": 0.07,
+        "batchInputPer1MTokens": null,
+        "batchOutputPer1MTokens": null
+      },
+      "source": "https://mistral.ai/pricing/api"
+    },
+    {
+      "id": "mistral/mistral-small-latest",
+      "provider": "mistral",
+      "modelId": "mistral-small-latest",
+      "displayName": "Mistral Small 4",
+      "status": "active",
+      "modalities": [
+        "text",
+        "vision",
+        "chat"
+      ],
+      "contextWindow": null,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "FR",
+      "modelDeveloper": "Mistral AI",
+      "provenance": {
+        "origin": "EU",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0.15,
+        "outputPer1MTokens": 0.6,
+        "cachedInputPer1MTokens": null,
+        "batchInputPer1MTokens": null,
+        "batchOutputPer1MTokens": null
+      },
+      "source": "https://mistral.ai/pricing/api"
+    },
+    {
+      "id": "mistral/ministral-3-8b",
+      "provider": "mistral",
+      "modelId": "ministral-3-8b",
+      "displayName": "Ministral 3 (8B)",
+      "status": "active",
+      "modalities": [
+        "text",
+        "vision",
+        "chat"
+      ],
+      "contextWindow": null,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "FR",
+      "modelDeveloper": "Mistral AI",
+      "provenance": {
+        "origin": "EU",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0.15,
+        "outputPer1MTokens": 0.15,
+        "cachedInputPer1MTokens": null,
+        "batchInputPer1MTokens": null,
+        "batchOutputPer1MTokens": null
+      },
+      "source": "https://mistral.ai/pricing/api"
+    },
+    {
+      "id": "mistral/codestral-latest",
+      "provider": "mistral",
+      "modelId": "codestral-latest",
+      "displayName": "Codestral (25.08)",
+      "status": "deprecated",
+      "modalities": [
+        "text",
+        "code"
+      ],
+      "contextWindow": 128000,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "FR",
+      "modelDeveloper": "Mistral AI",
+      "provenance": {
+        "origin": "EU",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0.3,
+        "outputPer1MTokens": 0.9,
+        "cachedInputPer1MTokens": null,
+        "batchInputPer1MTokens": null,
+        "batchOutputPer1MTokens": null
+      },
+      "source": "https://docs.mistral.ai/models/codestral-25-08",
+      "notes": "Deprecated Nov 30, 2026; retirement Dec 31, 2026."
+    },
+    {
+      "id": "mistral/mistral-embed",
+      "provider": "mistral",
+      "modelId": "mistral-embed",
+      "displayName": "Mistral Embed",
+      "status": "active",
+      "modalities": [
+        "embedding"
+      ],
+      "contextWindow": 8192,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "FR",
+      "modelDeveloper": "Mistral AI",
+      "provenance": {
+        "origin": "EU",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0.1,
+        "outputPer1MTokens": null,
+        "cachedInputPer1MTokens": null,
+        "batchInputPer1MTokens": null,
+        "batchOutputPer1MTokens": null
+      },
+      "source": "https://mistral.ai/pricing/api"
+    },
+    {
+      "id": "mistral/codestral-embed",
+      "provider": "mistral",
+      "modelId": "codestral-embed",
+      "displayName": "Codestral Embed",
+      "status": "active",
+      "modalities": [
+        "embedding",
+        "code"
+      ],
+      "contextWindow": null,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "FR",
+      "modelDeveloper": "Mistral AI",
+      "provenance": {
+        "origin": "EU",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0.15,
+        "outputPer1MTokens": null,
+        "cachedInputPer1MTokens": null,
+        "batchInputPer1MTokens": null,
+        "batchOutputPer1MTokens": null
+      },
+      "source": "https://mistral.ai/pricing/api"
+    },
+    {
+      "id": "azure-openai/gpt-4o",
+      "provider": "azure-openai",
+      "modelId": "gpt-4o",
+      "displayName": "GPT-4o (Azure, Global)",
+      "status": "active",
+      "modalities": [
+        "text",
+        "vision",
+        "chat"
+      ],
+      "contextWindow": 128000,
+      "maxOutputTokens": 16384,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "OpenAI",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 2.5,
+        "outputPer1MTokens": 10,
+        "cachedInputPer1MTokens": 1.25,
+        "batchInputPer1MTokens": 1.25,
+        "batchOutputPer1MTokens": 5
+      },
+      "source": "https://prices.azure.com/api/retail/prices (Azure OpenAI, eastus, Global deployment)",
+      "notes": "gpt-4o-2024-11-20 Global Standard."
+    },
+    {
+      "id": "azure-openai/gpt-4o-mini",
+      "provider": "azure-openai",
+      "modelId": "gpt-4o-mini",
+      "displayName": "GPT-4o mini (Azure, Global)",
+      "status": "active",
+      "modalities": [
+        "text",
+        "vision",
+        "chat"
+      ],
+      "contextWindow": 128000,
+      "maxOutputTokens": 16384,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "OpenAI",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0.15,
+        "outputPer1MTokens": 0.6,
+        "cachedInputPer1MTokens": 0.075,
+        "batchInputPer1MTokens": 0.075,
+        "batchOutputPer1MTokens": 0.3
+      },
+      "source": "https://prices.azure.com/api/retail/prices (Azure OpenAI, eastus, Global deployment)"
+    },
+    {
+      "id": "azure-openai/text-embedding-3-large",
+      "provider": "azure-openai",
+      "modelId": "text-embedding-3-large",
+      "displayName": "Text Embedding 3 Large (Azure, Global)",
+      "status": "active",
+      "modalities": [
+        "embedding"
+      ],
+      "contextWindow": 8192,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "OpenAI",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0.13,
+        "outputPer1MTokens": null,
+        "cachedInputPer1MTokens": null,
+        "batchInputPer1MTokens": null,
+        "batchOutputPer1MTokens": null
+      },
+      "source": "https://prices.azure.com/api/retail/prices (Azure OpenAI, eastus, Global deployment)"
+    },
+    {
+      "id": "nvidia-nim/meta/llama-3.3-70b-instruct",
+      "provider": "nvidia-nim",
+      "modelId": "meta/llama-3.3-70b-instruct",
+      "displayName": "Llama 3.3 70B Instruct (NIM)",
+      "status": "deprecated",
+      "modalities": [
+        "text",
+        "chat"
+      ],
+      "contextWindow": 131072,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "Meta",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0,
+        "outputPer1MTokens": 0,
+        "cachedInputPer1MTokens": null,
+        "batchInputPer1MTokens": null,
+        "batchOutputPer1MTokens": null,
+        "billingModel": "self-hosted-or-partner"
+      },
+      "source": "https://build.nvidia.com/meta/llama-3_3-70b-instruct",
+      "notes": "NVIDIA's hosted free endpoint is deprecated. Self-hosted NIM has no per-token charge; partner endpoints are billed by the partner."
+    },
+    {
+      "id": "nvidia-nim/nvidia/nv-embedqa-e5-v5",
+      "provider": "nvidia-nim",
+      "modelId": "nvidia/nv-embedqa-e5-v5",
+      "displayName": "NV-EmbedQA E5 v5 (NIM)",
+      "status": "deprecated",
+      "modalities": [
+        "embedding"
+      ],
+      "contextWindow": 512,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "NVIDIA",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0,
+        "outputPer1MTokens": 0,
+        "cachedInputPer1MTokens": null,
+        "batchInputPer1MTokens": null,
+        "batchOutputPer1MTokens": null,
+        "billingModel": "self-hosted-or-partner"
+      },
+      "source": "https://build.nvidia.com/nvidia/nv-embedqa-e5-v5",
+      "notes": "NVIDIA's hosted free endpoint is deprecated; download/self-host remains available."
+    },
+    {
+      "id": "xai/grok-4.7",
+      "provider": "xai",
+      "modelId": "grok-4.7",
+      "displayName": "Grok 4.7",
+      "status": "active",
+      "modalities": [
+        "text",
+        "vision",
+        "chat",
+        "reasoning"
+      ],
+      "contextWindow": 500000,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "xAI",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 2,
+        "outputPer1MTokens": 6,
+        "cachedInputPer1MTokens": 0.5,
+        "batchInputPer1MTokens": null,
+        "batchOutputPer1MTokens": null
+      },
+      "source": "https://docs.x.ai/docs/pricing",
+      "notes": "Prompts <200K; long context: input $4, cached $1, output $12."
+    },
+    {
+      "id": "xai/grok-4.3",
+      "provider": "xai",
+      "modelId": "grok-4.3",
+      "displayName": "Grok 4.3",
+      "status": "active",
+      "modalities": [
+        "text",
+        "vision",
+        "chat",
+        "reasoning"
+      ],
+      "contextWindow": 1000000,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "xAI",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 1.25,
+        "outputPer1MTokens": 2.5,
+        "cachedInputPer1MTokens": 0.2,
+        "batchInputPer1MTokens": null,
+        "batchOutputPer1MTokens": null
+      },
+      "source": "https://docs.x.ai/docs/pricing",
+      "notes": "Redirect target for retired grok-3 requests since May 15, 2026."
+    },
+    {
+      "id": "xai/grok-3",
+      "provider": "xai",
+      "modelId": "grok-3",
+      "displayName": "Grok 3",
+      "status": "retired",
+      "modalities": [
+        "text",
+        "chat"
+      ],
+      "contextWindow": 131072,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "xAI",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 3,
+        "outputPer1MTokens": 15,
+        "cachedInputPer1MTokens": 0.75,
+        "batchInputPer1MTokens": null,
+        "batchOutputPer1MTokens": null
+      },
+      "replacementModelId": "xai/grok-4.3",
+      "source": "https://docs.x.ai/developers/migration/may-15-retirement",
+      "notes": "Retired May 15, 2026; requests redirect to grok-4.3. Last published list price."
+    },
+    {
+      "id": "xai/grok-3-mini",
+      "provider": "xai",
+      "modelId": "grok-3-mini",
+      "displayName": "Grok 3 Mini",
+      "status": "retired",
+      "modalities": [
+        "text",
+        "chat",
+        "reasoning"
+      ],
+      "contextWindow": 131072,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "xAI",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0.3,
+        "outputPer1MTokens": 0.5,
+        "cachedInputPer1MTokens": 0.075,
+        "batchInputPer1MTokens": null,
+        "batchOutputPer1MTokens": null
+      },
+      "replacementModelId": "xai/grok-4.3",
+      "source": "https://docs.x.ai/developers/migration/may-15-retirement",
+      "notes": "Retired. Last published list price."
+    },
+    {
+      "id": "local-vllm/meta-llama/Llama-3.3-70B-Instruct",
+      "provider": "local-vllm",
+      "modelId": "meta-llama/Llama-3.3-70B-Instruct",
+      "displayName": "Llama 3.3 70B Instruct (local)",
+      "status": "active",
+      "modalities": [
+        "text",
+        "chat"
+      ],
+      "contextWindow": 131072,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "Meta",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0,
+        "outputPer1MTokens": 0,
+        "cachedInputPer1MTokens": 0,
+        "batchInputPer1MTokens": null,
+        "batchOutputPer1MTokens": null
+      },
+      "source": "Self-hosted; no per-token provider charge (infrastructure cost only)"
+    },
+    {
+      "id": "local-vllm/google/gemma-3-27b-it",
+      "provider": "local-vllm",
+      "modelId": "google/gemma-3-27b-it",
+      "displayName": "Gemma 3 27B IT (local)",
+      "status": "active",
+      "modalities": [
+        "text",
+        "vision",
+        "chat"
+      ],
+      "contextWindow": 131072,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "Google",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0,
+        "outputPer1MTokens": 0,
+        "cachedInputPer1MTokens": 0,
+        "batchInputPer1MTokens": null,
+        "batchOutputPer1MTokens": null
+      },
+      "source": "Self-hosted; no per-token provider charge (infrastructure cost only)"
+    },
+    {
+      "id": "local-vllm/microsoft/phi-4",
+      "provider": "local-vllm",
+      "modelId": "microsoft/phi-4",
+      "displayName": "Phi-4 (local)",
+      "status": "active",
+      "modalities": [
+        "text",
+        "chat"
+      ],
+      "contextWindow": 16384,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "Microsoft",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0,
+        "outputPer1MTokens": 0,
+        "cachedInputPer1MTokens": 0,
+        "batchInputPer1MTokens": null,
+        "batchOutputPer1MTokens": null
+      },
+      "source": "Self-hosted; no per-token provider charge (infrastructure cost only)"
+    },
+    {
+      "id": "local-vllm/nomic-ai/nomic-embed-text-v1.5",
+      "provider": "local-vllm",
+      "modelId": "nomic-ai/nomic-embed-text-v1.5",
+      "displayName": "Nomic Embed Text v1.5 (local)",
+      "status": "active",
+      "modalities": [
+        "embedding"
+      ],
+      "contextWindow": 8192,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "US",
+      "modelDeveloper": "Nomic AI",
+      "provenance": {
+        "origin": "US",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0,
+        "outputPer1MTokens": 0,
+        "cachedInputPer1MTokens": 0,
+        "batchInputPer1MTokens": null,
+        "batchOutputPer1MTokens": null
+      },
+      "source": "Self-hosted; no per-token provider charge (infrastructure cost only)"
+    },
+    {
+      "id": "local-vllm/HuggingFaceTB/SmolLM3-3B",
+      "provider": "local-vllm",
+      "modelId": "HuggingFaceTB/SmolLM3-3B",
+      "displayName": "SmolLM3 3B (local)",
+      "status": "active",
+      "modalities": [
+        "text",
+        "chat"
+      ],
+      "contextWindow": 65536,
+      "maxOutputTokens": null,
+      "countryOfOrigin": "FR",
+      "modelDeveloper": "Hugging Face",
+      "provenance": {
+        "origin": "EU",
+        "chineseOrigin": false,
+        "distilledFromChineseModel": false,
+        "notes": null
+      },
+      "pricing": {
+        "inputPer1MTokens": 0,
+        "outputPer1MTokens": 0,
+        "cachedInputPer1MTokens": 0,
+        "batchInputPer1MTokens": null,
+        "batchOutputPer1MTokens": null
+      },
+      "source": "Self-hosted; no per-token provider charge (infrastructure cost only)"
+    }
+  ]
+}
