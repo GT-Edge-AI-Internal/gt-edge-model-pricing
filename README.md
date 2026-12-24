@@ -129,10 +129,10 @@ All available global inference providers and models are included, regardless of 
 ## Current catalog
 
 <!-- STATS:START -->
-Last updated: **2026-12-23T22:57:39Z** (catalog version 2026.12.23)
+Last updated: **2026-12-24T13:30:37Z** (catalog version 2026.12.24)
 
 - Inference providers: **22**
-- Models: **2297** (litellm: 1825, curated-baseline: 21, openrouter: 451)
+- Models: **2298** (litellm: 1825, curated-baseline: 21, openrouter: 452)
 - GPU cloud providers: **7** with **79** GPU offers
 
 | Provider | Country | Models |
@@ -154,7 +154,7 @@ Last updated: **2026-12-23T22:57:39Z** (catalog version 2026.12.23)
 | Moonshot AI (Kimi) | CN | 13 |
 | NVIDIA NIM | US | 5 |
 | OpenAI | US | 160 |
-| OpenRouter | US | 451 |
+| OpenRouter | US | 452 |
 | Perplexity | US | 91 |
 | Together AI | US | 93 |
 | xAI | US | 49 |
@@ -170,7 +170,7 @@ Last updated: **2026-12-23T22:57:39Z** (catalog version 2026.12.23)
 | Nebius AI Cloud | NL | 7 |
 | RunPod | US | 21 |
 
-Feed status on last run: litellm OK, openrouter OK, gpu:coreweave OK, gpu:crusoe OK, gpu:digitalocean OK, gpu:lambda OK, gpu:modal OK, gpu:nebius OK, gpu:runpod OK
+Feed status on last run: litellm OK, openrouter OK, gpu:coreweave OK, gpu:crusoe OK, gpu:digitalocean OK, gpu:lambda OK, gpu:modal fallback, gpu:nebius OK, gpu:runpod OK
 <!-- STATS:END -->
 
 ## Using it with GT Edge Server
