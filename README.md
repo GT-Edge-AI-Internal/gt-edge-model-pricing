@@ -129,23 +129,23 @@ All available global inference providers and models are included, regardless of 
 ## Current catalog
 
 <!-- STATS:START -->
-Last updated: **2026-12-24T13:30:37Z** (catalog version 2026.12.24)
+Last updated: **2026-12-25T13:23:23Z** (catalog version 2026.12.25)
 
 - Inference providers: **22**
-- Models: **2298** (litellm: 1825, curated-baseline: 21, openrouter: 452)
+- Models: **2300** (litellm: 1827, curated-baseline: 21, openrouter: 452)
 - GPU cloud providers: **7** with **79** GPU offers
 
 | Provider | Country | Models |
 | --- | --- | ---: |
 | Alibaba Cloud (Qwen / DashScope) | CN | 45 |
-| Amazon Bedrock | US | 168 |
+| Amazon Bedrock | US | 169 |
 | Anthropic | US | 30 |
 | Azure OpenAI | US | 267 |
 | Cerebras | US | 8 |
 | Cohere | CA | 26 |
 | DeepInfra | US | 140 |
 | DeepSeek | CN | 10 |
-| Fireworks AI | US | 357 |
+| Fireworks AI | US | 358 |
 | Google Gemini API | US | 71 |
 | Google Vertex AI | US | 192 |
 | Groq | US | 12 |
