@@ -129,10 +129,10 @@ All available global inference providers and models are included, regardless of 
 ## Current catalog
 
 <!-- STATS:START -->
-Last updated: **2026-12-25T13:23:23Z** (catalog version 2026.12.25)
+Last updated: **2026-12-26T13:26:18Z** (catalog version 2026.12.26)
 
 - Inference providers: **22**
-- Models: **2300** (litellm: 1827, curated-baseline: 21, openrouter: 452)
+- Models: **2303** (litellm: 1828, curated-baseline: 21, openrouter: 454)
 - GPU cloud providers: **7** with **79** GPU offers
 
 | Provider | Country | Models |
@@ -145,7 +145,7 @@ Last updated: **2026-12-25T13:23:23Z** (catalog version 2026.12.25)
 | Cohere | CA | 26 |
 | DeepInfra | US | 140 |
 | DeepSeek | CN | 10 |
-| Fireworks AI | US | 358 |
+| Fireworks AI | US | 359 |
 | Google Gemini API | US | 71 |
 | Google Vertex AI | US | 192 |
 | Groq | US | 12 |
@@ -154,7 +154,7 @@ Last updated: **2026-12-25T13:23:23Z** (catalog version 2026.12.25)
 | Moonshot AI (Kimi) | CN | 13 |
 | NVIDIA NIM | US | 5 |
 | OpenAI | US | 160 |
-| OpenRouter | US | 452 |
+| OpenRouter | US | 454 |
 | Perplexity | US | 91 |
 | Together AI | US | 93 |
 | xAI | US | 49 |
