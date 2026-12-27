@@ -129,10 +129,10 @@ All available global inference providers and models are included, regardless of 
 ## Current catalog
 
 <!-- STATS:START -->
-Last updated: **2026-12-26T13:26:18Z** (catalog version 2026.12.26)
+Last updated: **2026-12-27T13:30:11Z** (catalog version 2026.12.27)
 
 - Inference providers: **22**
-- Models: **2303** (litellm: 1828, curated-baseline: 21, openrouter: 454)
+- Models: **2310** (litellm: 1828, curated-baseline: 21, openrouter: 461)
 - GPU cloud providers: **7** with **79** GPU offers
 
 | Provider | Country | Models |
@@ -154,7 +154,7 @@ Last updated: **2026-12-26T13:26:18Z** (catalog version 2026.12.26)
 | Moonshot AI (Kimi) | CN | 13 |
 | NVIDIA NIM | US | 5 |
 | OpenAI | US | 160 |
-| OpenRouter | US | 454 |
+| OpenRouter | US | 461 |
 | Perplexity | US | 91 |
 | Together AI | US | 93 |
 | xAI | US | 49 |
