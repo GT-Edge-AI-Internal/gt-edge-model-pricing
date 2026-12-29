@@ -129,7 +129,7 @@ All available global inference providers and models are included, regardless of 
 ## Current catalog
 
 <!-- STATS:START -->
-Last updated: **2026-12-28T13:25:47Z** (catalog version 2026.12.28)
+Last updated: **2026-12-29T13:30:33Z** (catalog version 2026.12.29)
 
 - Inference providers: **22**
 - Models: **2315** (litellm: 1833, curated-baseline: 21, openrouter: 461)
