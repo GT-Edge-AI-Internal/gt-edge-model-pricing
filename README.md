@@ -129,10 +129,10 @@ All available global inference providers and models are included, regardless of 
 ## Current catalog
 
 <!-- STATS:START -->
-Last updated: **2026-12-29T13:30:33Z** (catalog version 2026.12.29)
+Last updated: **2026-12-30T13:25:32Z** (catalog version 2026.12.30)
 
 - Inference providers: **22**
-- Models: **2315** (litellm: 1833, curated-baseline: 21, openrouter: 461)
+- Models: **2316** (litellm: 1834, curated-baseline: 21, openrouter: 461)
 - GPU cloud providers: **7** with **79** GPU offers
 
 | Provider | Country | Models |
@@ -145,7 +145,7 @@ Last updated: **2026-12-29T13:30:33Z** (catalog version 2026.12.29)
 | Cohere | CA | 26 |
 | DeepInfra | US | 140 |
 | DeepSeek | CN | 10 |
-| Fireworks AI | US | 360 |
+| Fireworks AI | US | 361 |
 | Google Gemini API | US | 71 |
 | Google Vertex AI | US | 192 |
 | Groq | US | 12 |
